@@ -6,6 +6,7 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { FileText, AlertCircle, Download, Loader2 } from "lucide-react";
 import { lectureService } from "@/services/lecture-service";
+
 import { toast } from "sonner";
 
 interface NotesTabProps {
