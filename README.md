@@ -4,13 +4,6 @@ Bano.ai is an intelligent audio-first lecture processing and study platform spec
 
 
 
-
-
-
-
-
-
-
 ---
 
 ## Architecture Overview
