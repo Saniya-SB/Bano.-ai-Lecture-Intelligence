@@ -2,8 +2,6 @@
 
 Bano.ai is an intelligent audio-first lecture processing and study platform specifically engineered for Indian higher education and coaching ecosystems. It processes mixed Hinglish (Hindi + English) classroom audio into dual-script transcripts (Devanagari & Roman), performs academic segment classification, and generates structured study materials (executive summaries, lecture notes, key concepts, glossaries, practice questions, and announcements).
 
-
-
 ---
 
 ## Architecture Overview
