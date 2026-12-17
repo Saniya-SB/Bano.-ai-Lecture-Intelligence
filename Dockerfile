@@ -21,7 +21,7 @@ COPY backend /app/backend
 
 # Expose port (Render automatically sets $PORT)
 ENV PORT=8000
-EXPOSE 8000
+EXPOSE 800
 
 # Set Python path so `backend.app.main` is importable
 ENV PYTHONPATH=/app
