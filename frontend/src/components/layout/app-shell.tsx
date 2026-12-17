@@ -10,7 +10,10 @@ import { useRouter } from "next/navigation";
 import { useAuth } from "@/hooks/use-auth";
 import { ROUTES } from "@/config/routes";
 
-
+interface AppShellProps {
+  children: React.ReactNode;
+  title?: string;
+}
 
 export function AppShell({ children, title }: AppShellProps) {
   const router = useRouter();
