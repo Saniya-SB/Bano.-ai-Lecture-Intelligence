@@ -84,4 +84,7 @@ This document outlines the mandatory production configuration, security verifica
   ```
   - Expected response: `{"status": "healthy", "environment": "production", "version": "0.1.0"}`
 
-- [
+- [ ] **Verify IDOR and Export Endpoints**
+  - Confirm cross-user lecture, transcript, material, and export requests return `404 Not Found`.
+  - Test `GET /api/v1/lectures/{id}/export?format=md` with owner token.
+
