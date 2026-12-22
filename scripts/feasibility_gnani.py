@@ -171,9 +171,6 @@ def main():
         print(f"[ERROR] Request failed: {e}")
         sys.exit(1)
 
-if __name__ == "__main__":
-    main()
-
 
 
 
