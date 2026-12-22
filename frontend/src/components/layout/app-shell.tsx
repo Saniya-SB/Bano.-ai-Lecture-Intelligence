@@ -15,6 +15,7 @@ interface AppShellProps {
   title?: string;
 }
 
+
 export function AppShell({ children, title }: AppShellProps) {
   const router = useRouter();
   const { isAuthenticated, isLoading, isError } = useAuth();
